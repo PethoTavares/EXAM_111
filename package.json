@@ -1,0 +1,26 @@
+{
+  "name": "exam_111",
+  "version": "1.0.0",
+  "description": "",
+  "main": "health.test.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node health.test.js",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PethoTavares/EXAM_111.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PethoTavares/EXAM_111/issues"
+  },
+  "homepage": "https://github.com/PethoTavares/EXAM_111#readme",
+  "devDependencies": {
+    "eslint": "^8.57.1"
+  }
+}
